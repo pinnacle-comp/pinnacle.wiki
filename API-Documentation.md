@@ -25,6 +25,7 @@ end)
 @*param* `action` — What to do.
 
 
+
 ---
 
 # Layout
@@ -87,7 +88,8 @@ The name of this output (or rather, of its connector).
 Add tags to this output.
 
 @*param* `...` — The names of the tags you want to add. You can also pass in a table.
-See: [OutputModule.add_tags](#OutputModule#add_tags) — The corresponding module function
+
+See: OutputModule.add_tags — The corresponding module function
 
 ## focused
 
@@ -98,7 +100,8 @@ See: [OutputModule.add_tags](#OutputModule#add_tags) — The corresponding modul
 ```
 
 Get whether or not this output is focused. This is currently defined as having the cursor on it.
-See: [OutputModule.focused](file:///home/jason/projects/pinnacle/api/lua/output.lua#348#9) — The corresponding module function
+
+See: OutputModule.focused — The corresponding module function
 
 ## loc
 
@@ -109,7 +112,8 @@ See: [OutputModule.focused](file:///home/jason/projects/pinnacle/api/lua/output.
 ```
 
 Get this output's location in the global space, in pixels.
-See: [OutputModule.loc](file:///home/jason/projects/pinnacle/api/lua/output.lua#279#9) — The corresponding module function
+
+See: OutputModule.loc — The corresponding module function
 
 ## make
 
@@ -120,7 +124,8 @@ See: [OutputModule.loc](file:///home/jason/projects/pinnacle/api/lua/output.lua#
 ```
 
 Get this output's make.
-See: [OutputModule.make](file:///home/jason/projects/pinnacle/api/lua/output.lua#251#9) — The corresponding module function
+
+See: OutputModule.make — The corresponding module function
 
 ## model
 
@@ -131,7 +136,8 @@ See: [OutputModule.make](file:///home/jason/projects/pinnacle/api/lua/output.lua
 ```
 
 Get this output's model.
-See: [OutputModule.model](file:///home/jason/projects/pinnacle/api/lua/output.lua#265#9) — The corresponding module function
+
+See: OutputModule.model — The corresponding module function
 
 ## name
 
@@ -152,7 +158,8 @@ Get this output's name. This is something like "eDP-1" or "HDMI-A-0".
 ```
 
 Get this output's physical size in millimeters.
-See: [OutputModule.physical_size](file:///home/jason/projects/pinnacle/api/lua/output.lua#330#9) — The corresponding module function
+
+See: OutputModule.physical_size — The corresponding module function
 
 ## refresh_rate
 
@@ -164,7 +171,8 @@ See: [OutputModule.physical_size](file:///home/jason/projects/pinnacle/api/lua/o
 
 Get this output's refresh rate in millihertz.
 For example, 60Hz will be returned as 60000.
-See: [OutputModule.refresh_rate](file:///home/jason/projects/pinnacle/api/lua/output.lua#316#9) — The corresponding module function
+
+See: OutputModule.refresh_rate — The corresponding module function
 
 ## res
 
@@ -175,7 +183,8 @@ See: [OutputModule.refresh_rate](file:///home/jason/projects/pinnacle/api/lua/ou
 ```
 
 Get this output's resolution in pixels.
-See: [OutputModule.res](file:///home/jason/projects/pinnacle/api/lua/output.lua#297#9) — The corresponding module function
+
+See: OutputModule.res — The corresponding module function
 
 ## tags
 
@@ -186,7 +195,8 @@ See: [OutputModule.res](file:///home/jason/projects/pinnacle/api/lua/output.lua#
 ```
 
 Get all tags on this output.
-See: [OutputModule.tags](file:///home/jason/projects/pinnacle/api/lua/output.lua#362#9) — The corresponding module function
+
+See: OutputModule.tags — The corresponding module function
 
 
 ---
@@ -203,6 +213,7 @@ function OutputModule.add_tags(op: Output, ...string)
 Add tags to the specified output.
 
 @*param* `...` — The names of the tags you want to add. You can also pass in a table.
+
 See:
   * [TagModule.add](file:///home/jason/projects/pinnacle/api/lua/tag.lua#105#9) — The called function
   * [Output.add_tags](file:///home/jason/projects/pinnacle/api/lua/output.lua#46#9) — The corresponding object method
@@ -233,7 +244,8 @@ function OutputModule.focused(op: Output)
 ```
 
 Get whether or not the specified output is focused. This is currently defined as having the cursor on it.
-See: [Output.focused](file:///home/jason/projects/pinnacle/api/lua/output.lua#96#9) — The corresponding object method
+
+See: Output.focused — The corresponding object method
 
 ## get_by_model
 
@@ -331,6 +343,7 @@ function OutputModule.get_for_tag(tag: Tag)
 ```
 
 Get the output the specified tag is on.
+
 See:
   * [TagModule.output](file:///home/jason/projects/pinnacle/api/lua/tag.lua#396#9) — A global method for fully qualified syntax (for you Rustaceans out there)
   * [Tag.output](file:///home/jason/projects/pinnacle/api/lua/tag.lua#62#9) — The corresponding object method
@@ -344,7 +357,8 @@ function OutputModule.loc(op: Output)
 ```
 
 Get the specified output's location in the global space, in pixels.
-See: [Output.loc](file:///home/jason/projects/pinnacle/api/lua/output.lua#67#9) — The corresponding object method
+
+See: Output.loc — The corresponding object method
 
 ## make
 
@@ -355,7 +369,8 @@ function OutputModule.make(op: Output)
 ```
 
 Get the specified output's make.
-See: [Output.make](file:///home/jason/projects/pinnacle/api/lua/output.lua#53#9) — The corresponding object method
+
+See: Output.make — The corresponding object method
 
 ## model
 
@@ -366,7 +381,8 @@ function OutputModule.model(op: Output)
 ```
 
 Get the specified output's model.
-See: [Output.model](file:///home/jason/projects/pinnacle/api/lua/output.lua#60#9) — The corresponding object method
+
+See: Output.model — The corresponding object method
 
 ## physical_size
 
@@ -377,7 +393,8 @@ function OutputModule.physical_size(op: Output)
 ```
 
 Get the specified output's physical size in millimeters.
-See: [Output.physical_size](file:///home/jason/projects/pinnacle/api/lua/output.lua#89#9) — The corresponding object method
+
+See: Output.physical_size — The corresponding object method
 
 ## refresh_rate
 
@@ -389,7 +406,8 @@ function OutputModule.refresh_rate(op: Output)
 
 Get the specified output's refresh rate in millihertz.
 For example, 60Hz will be returned as 60000.
-See: [Output.refresh_rate](file:///home/jason/projects/pinnacle/api/lua/output.lua#82#9) — The corresponding object method
+
+See: Output.refresh_rate — The corresponding object method
 
 ## res
 
@@ -400,7 +418,8 @@ function OutputModule.res(op: Output)
 ```
 
 Get the specified output's resolution in pixels.
-See: [Output.res](file:///home/jason/projects/pinnacle/api/lua/output.lua#74#9) — The corresponding object method
+
+See: Output.res — The corresponding object method
 
 ## tags
 
@@ -411,6 +430,7 @@ function OutputModule.tags(op: Output)
 ```
 
 Get the specified output's tags.
+
 See:
   * [TagModule.get_on_output](file:///home/jason/projects/pinnacle/api/lua/tag.lua#282#9) — The called function
   * [Output.tags](file:///home/jason/projects/pinnacle/api/lua/output.lua#38#9) — The corresponding object method
@@ -519,7 +539,8 @@ The internal id of this tag.
 Get this tag's active status.
 
 @*return* `active` — `true` if the tag is active, `false` if not, and `nil` if the tag doesn't exist.
-See: [TagModule.active](file:///home/jason/projects/pinnacle/api/lua/tag.lua#381#9) — The corresponding module function
+
+See: TagModule.active — The corresponding module function
 
 ## id
 
@@ -543,7 +564,8 @@ Get this tag's internal id.
 Get this tag's name.
 
 @*return* `name` — The name of this tag, or nil if it doesn't exist.
-See: [TagModule.name](file:///home/jason/projects/pinnacle/api/lua/tag.lua#367#9) — The corresponding module function
+
+See: TagModule.name — The corresponding module function
 
 ## output
 
@@ -556,7 +578,8 @@ See: [TagModule.name](file:///home/jason/projects/pinnacle/api/lua/tag.lua#367#9
 Get this tag's output.
 
 @*return* `output` — The output this tag is on, or nil if the tag doesn't exist.
-See: [TagModule.output](file:///home/jason/projects/pinnacle/api/lua/tag.lua#396#9) — The corresponding module function
+
+See: TagModule.output — The corresponding module function
 
 ## set_layout
 
@@ -577,7 +600,8 @@ layout:
     | "CornerBottomLeft" -- One main corner window in the bottom left with a column of windows on the right and a row on the top.
     | "CornerBottomRight" -- One main corner window in the bottom right with a column of windows on the left and a row on the top.
 ```
-See: [TagModule.set_layout](file:///home/jason/projects/pinnacle/api/lua/tag.lua#238#9) — The corresponding module function
+
+See: TagModule.set_layout — The corresponding module function
 
 ## switch_to
 
@@ -587,7 +611,8 @@ See: [TagModule.set_layout](file:///home/jason/projects/pinnacle/api/lua/tag.lua
 ```
 
 Switch to this tag.
-See: [TagModule.switch_to](file:///home/jason/projects/pinnacle/api/lua/tag.lua#192#9) — The corresponding module function
+
+See: TagModule.switch_to — The corresponding module function
 
 ## toggle
 
@@ -597,7 +622,8 @@ See: [TagModule.switch_to](file:///home/jason/projects/pinnacle/api/lua/tag.lua#
 ```
 
 Toggle this tag.
-See: [TagModule.toggle](file:///home/jason/projects/pinnacle/api/lua/tag.lua#144#9) — The corresponding module function
+
+See: TagModule.toggle — The corresponding module function
 
 
 ---
@@ -623,7 +649,8 @@ function TagModule.active(t: Tag)
 ```
 
 Get whether or not the specified tag is active.
-See: [Tag.active](file:///home/jason/projects/pinnacle/api/lua/tag.lua#48#9) — The corresponding object method
+
+See: Tag.active — The corresponding object method
 
 ## add
 
@@ -650,7 +677,8 @@ tag.add(op, tags) -- Add tags with those names
 @*param* `output` — The output you want these tags to be added to.
 
 @*param* `...` — The names of the new tags you want to add.
-See: [Output.add_tags](file:///home/jason/projects/pinnacle/api/lua/output.lua#46#9) — The corresponding object method
+
+See: Output.add_tags — The corresponding object method
 
 ## get_all
 
@@ -707,7 +735,8 @@ if op ~= nil then
     local tags = tag.get_on_output(op) -- All tags on the focused output
 end
 ```
-See: [Output.tags](file:///home/jason/projects/pinnacle/api/lua/output.lua#38#9) — The corresponding object method
+
+See: Output.tags — The corresponding object method
 
 ## name
 
@@ -725,7 +754,8 @@ Get the specified tag's name.
 print(tag.name(tag.get_by_name("Terminal")[1]))
 -- ...should print `Terminal`.
 ```
-See: [Tag.name](file:///home/jason/projects/pinnacle/api/lua/tag.lua#55#9) — The corresponding object method
+
+See: Tag.name — The corresponding object method
 
 ## output
 
@@ -736,6 +766,7 @@ function TagModule.output(t: Tag)
 ```
 
 Get the output the specified tag is on.
+
 See:
   * [OutputModule.get_for_tag](file:///home/jason/projects/pinnacle/api/lua/output.lua#232#9) — The called function
   * [Tag.output](file:///home/jason/projects/pinnacle/api/lua/tag.lua#62#9) — The corresponding object method
@@ -778,7 +809,8 @@ layout:
     | "CornerBottomLeft" -- One main corner window in the bottom left with a column of windows on the right and a row on the top.
     | "CornerBottomRight" -- One main corner window in the bottom right with a column of windows on the left and a row on the top.
 ```
-See: [Tag.set_layout](file:///home/jason/projects/pinnacle/api/lua/tag.lua#81#9) — The corresponding object method
+
+See: Tag.set_layout — The corresponding object method
 
 ## switch_to
 
@@ -804,7 +836,8 @@ local
 @*param* `name` — The name of the tag.
 
 @*param* `output` — The output.
-See: [Tag.switch_to](file:///home/jason/projects/pinnacle/api/lua/tag.lua#68#9) — The corresponding object method
+
+See: Tag.switch_to — The corresponding object method
 
 ## toggle
 
@@ -828,7 +861,8 @@ tag.toggle("2", op)
 @*param* `name` — The name of the tag.
 
 @*param* `output` — The output.
-See: [Tag.toggle](file:///home/jason/projects/pinnacle/api/lua/tag.lua#74#9) — The corresponding object method
+
+See: Tag.toggle — The corresponding object method
 
 
 ---
@@ -862,7 +896,8 @@ print(window.get_focused():class())
 ```
 
 @*return* `class` — This window's class, or nil if it doesn't exist.
-See: [WindowModule.class](file:///home/jason/projects/pinnacle/api/lua/window.lua#465#9) — The corresponding module function
+
+See: WindowModule.class — The corresponding module function
 
 ## close
 
@@ -880,7 +915,8 @@ This will trigger save prompts in applications like GIMP.
 ```lua
 window.get_focused():close() -- close the currently focused window
 ```
-See: [WindowModule.close](file:///home/jason/projects/pinnacle/api/lua/window.lua#371#9) — The corresponding module function
+
+See: WindowModule.close — The corresponding module function
 
 ## floating
 
@@ -900,7 +936,8 @@ print(window.get_focused():floating())
 ```
 
 @*return* `floating` — `true` if it's floating, `false` if it's tiled, or nil if it doesn't exist.
-See: [WindowModule.floating](file:///home/jason/projects/pinnacle/api/lua/window.lua#513#9) — The corresponding module function
+
+See: WindowModule.floating — The corresponding module function
 
 ## focused
 
@@ -918,7 +955,8 @@ print(window.get_focused():focused()) -- should print `true`.
 ```
 
 @*return* `floating` — `true` if it's floating, `false` if it's tiled, or nil if it doesn't exist.
-See: [WindowModule.focused](file:///home/jason/projects/pinnacle/api/lua/window.lua#535#9) — The corresponding module function
+
+See: WindowModule.focused — The corresponding module function
 
 ## id
 
@@ -955,7 +993,8 @@ local loc = that_window:loc()
 ```
 
 @*return* `loc` — The location of the window, or nil if it's not on-screen or alive.
-See: [WindowModule.loc](file:///home/jason/projects/pinnacle/api/lua/window.lua#434#9) — The corresponding module function
+
+See: WindowModule.loc — The corresponding module function
 
 ## move_to_tag
 
@@ -972,7 +1011,8 @@ Move this window to a tag, removing all other ones.
 window.get_focused():move_to_tag("5")
 -- ...will make the window only appear on tag 5.
 ```
-See: [WindowModule.move_to_tag](file:///home/jason/projects/pinnacle/api/lua/window.lua#302#9) — The corresponding module function
+
+See: WindowModule.move_to_tag — The corresponding module function
 
 ## set_size
 
@@ -989,7 +1029,8 @@ window.get_focused():set_size({ w = 500, h = 500 }) -- make the window square an
 window.get_focused():set_size({ h = 300 })          -- keep the window's width but make it 300 pixels tall
 window.get_focused():set_size({})                   -- do absolutely nothing useful
 ```
-See: [WindowModule.set_size](file:///home/jason/projects/pinnacle/api/lua/window.lua#347#9) — The corresponding module function
+
+See: WindowModule.set_size — The corresponding module function
 
 ## size
 
@@ -1009,7 +1050,8 @@ local size = window.get_focused():size()
 ```
 
 @*return* `size` — The size of the window, or nil if it doesn't exist.
-See: [WindowModule.size](file:///home/jason/projects/pinnacle/api/lua/window.lua#401#9) — The corresponding module function
+
+See: WindowModule.size — The corresponding module function
 
 ## title
 
@@ -1029,7 +1071,8 @@ print(window.get_focused():title())
 ```
 
 @*return* `title` — This window's title, or nil if it doesn't exist.
-See: [WindowModule.title](file:///home/jason/projects/pinnacle/api/lua/window.lua#489#9) — The corresponding module function
+
+See: WindowModule.title — The corresponding module function
 
 ## toggle_floating
 
@@ -1044,7 +1087,8 @@ Toggle this window's floating status.
 ```lua
 window.get_focused():toggle_floating() -- toggles the focused window between tiled and floating
 ```
-See: [WindowModule.toggle_floating](file:///home/jason/projects/pinnacle/api/lua/window.lua#382#9) — The corresponding module function
+
+See: WindowModule.toggle_floating — The corresponding module function
 
 ## toggle_tag
 
@@ -1063,7 +1107,8 @@ Note: toggling off all tags currently makes a window not response to layouting.
 window.get_focused():toggle_tag("2")
 -- ...will also make the window appear on tag 2.
 ```
-See: [WindowModule.toggle_tag](file:///home/jason/projects/pinnacle/api/lua/window.lua#264#9) — The corresponding module function
+
+See: WindowModule.toggle_tag — The corresponding module function
 
 
 ---
@@ -1101,7 +1146,8 @@ end
 ```
 
 @*return* `class` — This window's class, or nil if it doesn't exist.
-See: [WindowModule.class](file:///home/jason/projects/pinnacle/api/lua/window.lua#465#9) — The corresponding object method
+
+See: Window.class — The corresponding object method
 
 ## close
 
@@ -1122,7 +1168,8 @@ if win ~= nil then
     window.close(win) -- close the currently focused window
 end
 ```
-See: [WindowModule.close](file:///home/jason/projects/pinnacle/api/lua/window.lua#371#9) — The corresponding object method
+
+See: Window.close — The corresponding object method
 
 ## floating
 
@@ -1145,7 +1192,8 @@ end
 ```
 
 @*return* `floating` — `true` if it's floating, `false` if it's tiled, or nil if it doesn't exist.
-See: [WindowModule.floating](file:///home/jason/projects/pinnacle/api/lua/window.lua#513#9) — The corresponding object method
+
+See: Window.floating — The corresponding object method
 
 ## focused
 
@@ -1166,7 +1214,8 @@ end
 ```
 
 @*return* `floating` — `true` if it's floating, `false` if it's tiled, or nil if it doesn't exist.
-See: [WindowModule.focused](file:///home/jason/projects/pinnacle/api/lua/window.lua#535#9) — The corresponding object method
+
+See: Window.focused — The corresponding object method
 
 ## get_all
 
@@ -1235,7 +1284,8 @@ local loc = window.loc(win)
 ```
 
 @*return* `loc` — The location of the window, or nil if it's not on-screen or alive.
-See: [WindowModule.loc](file:///home/jason/projects/pinnacle/api/lua/window.lua#434#9) — The corresponding object method
+
+See: Window.loc — The corresponding object method
 
 ## move_to_tag
 
@@ -1246,7 +1296,8 @@ function WindowModule.move_to_tag(w: Window, name: string, output?: Output)
 
 Move the specified window to the tag with the given name and (optional) output.
 You can also provide a tag object instead of a name and output.
-See: [WindowModule.move_to_tag](file:///home/jason/projects/pinnacle/api/lua/window.lua#302#9) — The corresponding object method
+
+See: Window.move_to_tag — The corresponding object method
 
 ## set_size
 
@@ -1266,7 +1317,8 @@ if win ~= nil then
     window.set_size(win, {})                   -- do absolutely nothing useful
 end
 ```
-See: [WindowModule.set_size](file:///home/jason/projects/pinnacle/api/lua/window.lua#347#9) — The corresponding object method
+
+See: Window.set_size — The corresponding object method
 
 ## size
 
@@ -1286,7 +1338,8 @@ local size = window.size(win)
 ```
 
 @*return* `size` — The size of the window, or nil if it doesn't exist.
-See: [WindowModule.size](file:///home/jason/projects/pinnacle/api/lua/window.lua#401#9) — The corresponding object method
+
+See: Window.size — The corresponding object method
 
 ## title
 
@@ -1309,7 +1362,8 @@ end
 ```
 
 @*return* `title` — This window's title, or nil if it doesn't exist.
-See: [WindowModule.title](file:///home/jason/projects/pinnacle/api/lua/window.lua#489#9) — The corresponding object method
+
+See: Window.title — The corresponding object method
 
 ## toggle_floating
 
@@ -1319,7 +1373,8 @@ function WindowModule.toggle_floating(win: Window)
 ```
 
 Toggle the specified window between tiled and floating.
-See: [WindowModule.toggle_floating](file:///home/jason/projects/pinnacle/api/lua/window.lua#382#9) — The corresponding object method
+
+See: Window.toggle_floating — The corresponding object method
 
 ## toggle_tag
 
@@ -1330,7 +1385,8 @@ function WindowModule.toggle_tag(w: Window, name: string, output?: Output)
 
 Toggle the tag with the given name and (optional) output for the specified window.
 You can also provide a tag object instead of a name and output.
-See: [WindowModule.toggle_tag](file:///home/jason/projects/pinnacle/api/lua/window.lua#264#9) — The corresponding object method
+
+See: Window.toggle_tag — The corresponding object method
 
 
 ---
