@@ -87,7 +87,7 @@ The name of this output (or rather, of its connector).
 Add tags to this output.
 
 @*param* `...` — The names of the tags you want to add. You can also pass in a table.
-See: [OutputModule.add_tags](#add_tags) — The corresponding module function
+See: [OutputModule.add_tags](#OutputModule#add_tags) — The corresponding module function
 
 ## focused
 
