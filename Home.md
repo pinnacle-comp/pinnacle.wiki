@@ -1,1 +1,1 @@
-Whoa is there documentation here? Finally? So cool
+Documentation for the `main` branch: https://ottatop.github.io/pinnacle/main
