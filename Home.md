@@ -1,1 +1,1 @@
-Documentation for the `main` branch: https://ottatop.github.io/pinnacle/main
+Documentation for the `main` branch: https://pinnacle-comp.github.io/pinnacle/main
